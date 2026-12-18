@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-env-checker"
+version = "0.5.1"
+description = "Lightweight Python CLI utility (6b7efa) for env checker with clean stdout formatting."
+authors = [{ name = "tidal-works-29" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
